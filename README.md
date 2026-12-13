@@ -75,6 +75,7 @@ to adapt its layout to different screen sizes.
 
 All five pages were manually tested on desktop,
 tablet and mobile screen sizes.
+The website includes a responsive hamburger navigation menu for mobile and tablet devices with screen widths of 900px or less. JavaScript is used to open and close the menu, while CSS media queries control its appearance. The menu also supports keyboard navigation and uses ARIA attributes to improve accessibility.
 
 ## Accessibility
 
@@ -172,3 +173,8 @@ It also supported the exploration of accessibility practices, responsive design 
 
 The website was implemented, reviewed and manually tested in Visual Studio Code to ensure that its functionality met the project requirements.
 
+## Live Website
+
+The Madrid Explorer website is hosted using GitHub Pages.
+
+https://gbs-web-development-jun-25-cohort.github.io/Madrid-Explorer/
