@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your favourite attractions in Madrid.">
+
+    <title>My Places | Madrid Explorer</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">MADRID EXPLORER</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="attractions.html">Attractions</a></li>
+                <li><a href="about.html">About Madrid</a></li>
+                <li><a href="favourites.html">My Places</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <section class="attractions-heading">
+
+            <h1>My Favourite Places</h1>
+
+            <p>Save your favourite attractions and plan
+                your perfect visit to Madrid.</p>
+
+        </section>
+
+        <section class="favourites-summary">
+
+            <h2>Total Favourites:
+                <span id="favouritesCount">0</span>
+            </h2>
+
+            <p id="emptyMessage">
+                You haven't added any favourite attractions yet.
+            </p>
+
+            <a href="attractions.html" class="explore-button">
+                Explore Attractions
+            </a>
+
+        </section>
+
+        <section id="favouritesContainer"
+            class="attractions-container">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Madrid Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

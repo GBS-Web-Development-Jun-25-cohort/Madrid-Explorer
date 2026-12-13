@@ -1,0 +1,640 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf8f3;
+    color: #292929;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #ffffff;
+}
+
+.logo {
+    color: #a84432;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #292929;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a84432;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("../media/madrid.webp") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-subtitle {
+    color: #f0b58b;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #a84432;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #823324;
+}
+
+
+/* FEATURED ATTRACTIONS */
+
+.featured {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #292929;
+}
+
+.section-description {
+    color: #666666;
+    margin-bottom: 35px;
+}
+
+.featured-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.featured-card {
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-card h3 {
+    color: #a84432;
+    margin-bottom: 12px;
+}
+
+.featured-card p {
+    color: #666666;
+}
+
+.view-all {
+    display: inline-block;
+    margin-top: 30px;
+    color: #a84432;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .featured-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        padding: 45px 6%;
+    }
+
+}
+
+/* ATTRACTIONS PAGE */
+
+.attractions-heading {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #f0e8dc;
+}
+
+.attractions-heading h1 {
+    font-size: 36px;
+    color: #a84432;
+    margin-bottom: 10px;
+}
+
+.attractions-heading p {
+    color: #555555;
+    max-width: 600px;
+    margin: auto;
+}
+
+.attractions-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px 7%;
+}
+
+.attraction-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-5px);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.attraction-info {
+    padding: 20px;
+}
+
+.category {
+    display: inline-block;
+    background-color: #f0e8dc;
+    color: #a84432;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.attraction-info h2 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.attraction-info p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.attraction-info .location {
+    color: #333333;
+    font-weight: bold;
+}
+
+.details-button,
+.favourite-button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.details-button {
+    background-color: #a84432;
+    color: white;
+}
+
+.favourite-button {
+    background-color: #f0e8dc;
+    color: #a84432;
+}
+
+.details-button:hover {
+    background-color: #823324;
+}
+
+.favourite-button:hover {
+    background-color: #e5d5c4;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media screen and (max-width: 900px) {
+
+    .attractions-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .attractions-container {
+        grid-template-columns: 1fr;
+        padding: 30px 6%;
+    }
+
+    .attractions-heading h1 {
+        font-size: 29px;
+    }
+
+    .attraction-card img {
+        height: 230px;
+    }
+
+}
+/* Search and category filter */
+
+.search-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 30px 20px;
+}
+
+.search-filter input,
+.search-filter select {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+    max-width: 100%;
+}
+
+.search-filter input {
+    width: 300px;
+}
+
+.search-filter label {
+    font-weight: bold;
+    color: #a84432;
+}
+
+/* Mobile search layout */
+
+@media (max-width: 600px) {
+    .search-filter {
+        flex-direction: column;
+    }
+
+    .search-filter input,
+    .search-filter select {
+        width: 100%;
+    }
+}
+/* Additional attraction details */
+
+.extra-details {
+    background-color: #f5f1e8;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #a84432;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* Favourites page */
+
+.favourites-summary {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.favourites-summary h2 {
+    color: #a84432;
+    margin-bottom: 20px;
+}
+
+.favourites-summary p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.explore-button {
+    display: inline-block;
+    background-color: #a84432;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.explore-button:hover {
+    background-color: #803326;
+}
+/* Favourite buttons */
+
+.favourite-button.saved {
+    background-color: #a84432;
+    color: white;
+}
+
+.remove-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #a84432;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.remove-button:hover {
+    background-color: #803326;
+}
+/* About Madrid page */
+
+.about-intro {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-intro img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #a84432;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-grid {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h2 {
+    color: #a84432;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    line-height: 1.8;
+}
+
+.about-bottom {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about-bottom h2 {
+    color: #a84432;
+    margin-bottom: 15px;
+}
+
+.about-bottom p {
+    margin-bottom: 25px;
+}
+
+/* Responsive About page */
+
+@media (max-width: 768px) {
+
+    .about-intro {
+        flex-direction: column;
+    }
+
+    .about-intro img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contact page */
+
+.contact-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contact-container h2 {
+    color: #a84432;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.contact-container label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.contact-container textarea {
+    resize: vertical;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+    outline: 2px solid #a84432;
+}
+
+.send-button {
+    width: 100%;
+    padding: 14px;
+    background-color: #a84432;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.send-button:hover {
+    background-color: #803326;
+}
+
+#formMessage {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Responsive contact page */
+
+@media (max-width: 768px) {
+    .contact-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+/* Accessibility improvement 1: Keyboard focus */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 4px;
+}
+/* Accessibility improvement 2: Skip navigation */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: #252525;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}

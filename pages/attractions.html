@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the best attractions and places to visit in Madrid, Spain.">
+
+    <title>Attractions | Madrid Explorer</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">MADRID EXPLORER</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="attractions.html">Attractions</a></li>
+                <li><a href="about.html">About Madrid</a></li>
+                <li><a href="favourites.html">My Places</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Introduction -->
+    <main id="main-content" tabindex="-1">
+
+        <section class="attractions-heading">
+
+            <h1>Explore Madrid</h1>
+
+            <p>
+                Discover the most beautiful landmarks, museums,
+                parks and cultural places in Spain's capital.
+            </p>
+
+        </section>
+
+<div class="search-filter">
+
+    <label for="searchInput">Search attractions:</label>
+
+    <input type="text" id="searchInput"
+        placeholder="Search attractions...">
+
+    <label for="categoryFilter">Category:</label>
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Landmark">Landmark</option>
+        <option value="Museum">Museum</option>
+        <option value="Park">Park</option>
+        <option value="Historic Square">Historic Square</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Sport">Sport</option>
+    </select>
+
+</div>
+        <!-- Attractions -->
+        <section class="attractions-container">
+
+            <article class="attraction-card">
+
+                <img src="../media/royal-palace.webp"
+                     alt="Royal Palace of Madrid">
+
+                <div class="attraction-info">
+                    <span class="category">Landmark</span>
+
+                    <h2>Royal Palace</h2>
+
+                    <p>
+                        Discover the official residence of the
+                        Spanish Royal Family and its impressive
+                        architecture.
+                    </p>
+
+                    <p class="location">Location: Central Madrid</p>
+                    <p class="extra-details" hidden>
+    The Royal Palace contains over 3,000 rooms and
+    is one of the largest royal palaces in Europe.
+    Visitors can explore its beautiful architecture,
+    historic rooms and artwork.
+</p>
+
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="royal-palace">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="attraction-card">
+
+                <img src="../media/prado-museum.webp"
+                     alt="Prado Museum building in Madrid">
+
+                <div class="attraction-info">
+                    <span class="category">Museum</span>
+
+                    <h2>Prado Museum</h2>
+
+                    <p>
+                        Explore one of Europe's most important
+                        art collections, featuring famous
+                        Spanish and European artists.
+                    </p>
+
+                    <p class="location">Location: Paseo del Prado</p>
+<p class="extra-details" hidden>
+    The Prado Museum opened in 1819 and contains
+    famous artworks by artists such as Velázquez,
+    Goya and El Greco.
+</p>
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="prado-museum">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="attraction-card">
+
+                <img src="../media/retiro-park.webp"
+                     alt="Lake and monument in Retiro Park">
+
+                <div class="attraction-info">
+                    <span class="category">Park</span>
+
+                    <h2>Retiro Park</h2>
+
+                    <p>
+                        Enjoy peaceful gardens, beautiful
+                        walking paths and the famous lake
+                        in the heart of Madrid.
+                    </p>
+
+                    <p class="location">Location: Retiro</p>
+<p class="extra-details" hidden>
+    Retiro Park is a UNESCO World Heritage Site
+    as part of the Landscape of Light. Visitors can
+    enjoy boating, gardens and the Crystal Palace.
+</p>
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="retiro-park">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="attraction-card">
+
+                <img src="../media/plaza-mayor.webp"
+                     alt="Historic Plaza Mayor square">
+
+                <div class="attraction-info">
+                    <span class="category">Historic Square</span>
+
+                    <h2>Plaza Mayor</h2>
+
+                    <p>
+                        Visit this famous historic square
+                        surrounded by traditional Spanish
+                        architecture and cafés.
+                    </p>
+
+                    <p class="location">Location: Madrid Centre</p>
+<p class="extra-details" hidden>
+    Plaza Mayor is a historic square dating back
+    to the 17th century. It is surrounded by
+    traditional buildings, restaurants and cafes.
+</p>
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="plaza-mayor">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="attraction-card">
+
+                <img src="../media/gran-via.webp"
+                     alt="Gran Via street in Madrid">
+
+                <div class="attraction-info">
+                    <span class="category">Shopping</span>
+
+                    <h2>Gran Vía</h2>
+
+                    <p>
+                        Explore Madrid's famous shopping street,
+                        known for its theatres, restaurants
+                        and impressive buildings.
+                    </p>
+
+                    <p class="location">Location: Gran Vía</p>
+<p class="extra-details" hidden>
+    Gran Vía is one of Madrid's most famous streets,
+    known for its theatres, shops, restaurants
+    and impressive architecture.
+</p>
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="gran-via">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="attraction-card">
+
+                <img src="../media/bernabeu-stadium.webp"
+                     alt="Santiago Bernabeu Stadium">
+
+                <div class="attraction-info">
+                    <span class="category">Sport</span>
+
+                    <h2>Santiago Bernabéu Stadium</h2>
+
+                    <p>
+                        Discover the home of Real Madrid
+                        Football Club and its famous
+                        football history.
+                    </p>
+
+                    <p class="location">Location: Chamartín</p>
+<p class="extra-details" hidden>
+    The Santiago Bernabéu Stadium is the home
+    of Real Madrid Football Club. Visitors can
+    discover the club's history and trophies
+    through stadium tours.
+</p>
+                    <button class="details-button" type="button">
+                        View Details
+                    </button>
+
+                    <button class="favourite-button"
+                            type="button"
+                            data-id="bernabeu">
+                        Add to Favourites
+                    </button>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Madrid Explorer. All rights reserved.</p>
+        <p>Discover Madrid, Spain.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
