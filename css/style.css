@@ -638,3 +638,57 @@ textarea:focus-visible {
 .skip-link:focus {
     top: 10px;
 }
+/* Responsive hamburger navigation */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #a84432;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px;
+    }
+
+    .nav-links li {
+        border-bottom: 1px solid #f0e8dc;
+    }
+}
